@@ -1,0 +1,93 @@
+.modalTotal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+
+
+}
+
+.modal {
+    background: #EF6B4A;
+    position: relative;
+    color: white;
+    text-align: center;
+    width: 646px;
+    height: 282px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 80%;
+}
+
+.texto h2 {
+    font-family: Nunito Sans, sans-serif;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: 100%;
+
+}
+
+.texto p {
+    font-family: Nunito Sans;
+    font-weight: 200;
+    font-style: Italic;
+    font-size: 30px;
+    line-height: 100%;
+
+}
+
+.fechar {
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top:0;
+    right: 0;
+
+}
+.modalButtons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.modalButtons button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modalButtons button {
+    background-color: #ffffff;
+    color: #e64a19;
+    border: 2px solid #e64a19;
+}
+
+.modalButtons button:hover {
+    background-color: #e64a19;
+    color: #fff;
+}
